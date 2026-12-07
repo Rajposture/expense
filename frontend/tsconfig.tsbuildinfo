@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/format.ts","./src/main.tsx","./src/types.ts","./src/components/deletedialog.tsx","./src/components/ledgerview.tsx","./src/components/monthlyview.tsx","./src/components/summarystrip.tsx","./src/components/transactionmodal.tsx"],"version":"5.9.3"}
